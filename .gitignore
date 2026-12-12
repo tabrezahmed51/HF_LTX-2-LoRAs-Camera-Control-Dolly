@@ -4,3 +4,24 @@ __pycache__/
 .ltx2_admins.json
 .ltx2_bot_settings.json
 .env
+
+# --- secrets (managed by repo-guardian) ---
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+id_rsa
+id_ed25519
+.secrets
+secrets.json
+credentials.json
+# --- local/tooling noise ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.py[cod]
+node_modules/
