@@ -1,7 +1,7 @@
 einops
 numpy
 torchaudio==2.11.1
-transformers==5.10.1
+transformers==5.25.0
 safetensors
 accelerate
 flashpack==0.4.5
